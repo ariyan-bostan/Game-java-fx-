@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane fx:id="pane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/11.0.2" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label fx:id="score" layoutX="279.0" layoutY="2.0" prefHeight="25.0" prefWidth="42.0" />
+      <Label fx:id="min" layoutX="279.0" layoutY="32.0" prefHeight="17.0" prefWidth="11.0" />
+      <Label layoutX="207.0" layoutY="1.0" text="SCORE :" textFill="#6000ff">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="207.0" layoutY="27.0" prefHeight="27.0" prefWidth="60.0" text="TIME:" textFill="#6105ff">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="sec" layoutX="307.0" layoutY="32.0" prefHeight="17.0" prefWidth="22.0" textFill="#212121" />
+      <Label layoutX="299.0" layoutY="32.0" text=":" textFill="RED" />
+   </children>
+</Pane>

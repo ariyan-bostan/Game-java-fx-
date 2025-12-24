@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane fx:id="pane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="481.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/11.0.2" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label fx:id="massage" layoutX="233.0" layoutY="336.0" prefHeight="38.0" prefWidth="134.0" text="YOU  LOST">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <Button fx:id="buttonBack" layoutX="247.0" layoutY="405.0" mnemonicParsing="false" text="Again Play Game" />
+      <Button fx:id="buttonScore" layoutX="258.0" layoutY="430.0" mnemonicParsing="false" text="Report Score" />
+   </children>
+</Pane>

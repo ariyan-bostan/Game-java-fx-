@@ -1,0 +1,11 @@
+#pane{
+    -fx-background-color: #000c51;
+}
+#score{
+    -fx-text-fill: red;
+}
+#min{
+    -fx-text-fill: red;
+}#sec{
+    -fx-text-fill: red;
+}
